@@ -1,0 +1,107 @@
+.page[data-astro-cid-ruvg6z4q] {
+  padding-top:clamp(28px,4vw,56px)
+}
+
+.crumbs[data-astro-cid-ruvg6z4q] {
+  display:flex;
+  gap:10px;
+  padding-bottom:14px;
+  border-bottom:1px solid var(--ink)
+}
+
+.crumbs[data-astro-cid-ruvg6z4q] a[data-astro-cid-ruvg6z4q] {
+  text-decoration:none
+}
+
+.crumbs[data-astro-cid-ruvg6z4q] a[data-astro-cid-ruvg6z4q]:hover {
+  color:var(--accent)
+}
+
+.layout[data-astro-cid-ruvg6z4q] {
+  display:grid;
+  grid-template-columns:repeat(12,minmax(0,1fr));
+  gap:32px var(--gutter);
+  padding-top:clamp(28px,4vw,56px);
+  align-items:start
+}
+
+.side[data-astro-cid-ruvg6z4q] {
+  grid-column:1 / span 3;
+  display:flex;
+  flex-direction:column;
+  gap:14px
+}
+
+@media(min-width:1001px) {
+  .side[data-astro-cid-ruvg6z4q] {
+    position:sticky;
+    top:calc(var(--header) + 32px)
+  }
+}
+
+h1[data-astro-cid-ruvg6z4q] {
+  margin:0;
+  font-family:var(--font-display);
+  font-weight:800;
+  font-size:var(--fs-xl);
+  line-height:1
+}
+
+.role[data-astro-cid-ruvg6z4q] {
+  margin:0;
+  display:flex;
+  align-items:center;
+  gap:10px;
+  font-weight:500;
+  font-size:var(--fs-sm)
+}
+
+.dot[data-astro-cid-ruvg6z4q] {
+  width:12px;
+  height:12px;
+  border-radius:50%;
+  background:var(--blue);
+  flex:none
+}
+
+.actions[data-astro-cid-ruvg6z4q] {
+  list-style:none;
+  margin:8px 0 0;
+  padding:14px 0 0;
+  border-top:1px solid var(--ink);
+  display:flex;
+  flex-direction:column;
+  gap:10px;
+  font-size:var(--fs-sm)
+}
+
+.sheet[data-astro-cid-ruvg6z4q] {
+  grid-column:5 / -1;
+  margin:0
+}
+
+.sheet[data-astro-cid-ruvg6z4q] img[data-astro-cid-ruvg6z4q] {
+  width:100%;
+  background:#fff;
+  border-radius:12px;
+  box-shadow:0 0 0 1px var(--rule),0 10px 30px -12px #0000001f
+}
+
+.sheet[data-astro-cid-ruvg6z4q] figcaption[data-astro-cid-ruvg6z4q] {
+  font-family:var(--font-mono);
+  font-size:var(--fs-xs);
+  color:var(--ink-2);
+  margin-top:10px;
+  letter-spacing:.04em
+}
+
+@media(max-width:1000px) {
+  .side[data-astro-cid-ruvg6z4q],.sheet[data-astro-cid-ruvg6z4q] {
+    grid-column:1 / -1
+  }
+  .actions[data-astro-cid-ruvg6z4q] {
+    flex-direction:row;
+    flex-wrap:wrap;
+    gap:10px 24px
+  }
+}
