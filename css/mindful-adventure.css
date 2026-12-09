@@ -1,0 +1,15 @@
+/* Keep the portrait app demo at a comfortable phone size. */
+.case .body .phone-demo {
+  margin: 28px 0 36px;
+}
+
+.case .body .phone-demo video {
+  display: block;
+  width: auto;
+  height: auto;
+  max-width: min(100%, 280px);
+  max-height: min(560px, 70svh);
+  margin-inline: auto;
+  object-fit: contain;
+  border-radius: var(--radius);
+}
