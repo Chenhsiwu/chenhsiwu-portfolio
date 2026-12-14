@@ -375,3 +375,27 @@ h2[data-astro-cid-sz7xmlte] {
     justify-self:start
   }
 }
+
+/* Keep the English portfolio label compact beside the name. */
+.brand-name[data-astro-cid-dmqpwcec] {
+  white-space: nowrap;
+}
+
+.brand-ja[data-astro-cid-dmqpwcec] {
+  letter-spacing: .08em;
+}
+
+@media (max-width: 400px) {
+  .bar[data-astro-cid-dmqpwcec] {
+    gap: 14px;
+  }
+  .brand[data-astro-cid-dmqpwcec] {
+    gap: 8px;
+  }
+  .brand-name[data-astro-cid-dmqpwcec] {
+    font-size: 1rem;
+  }
+  .brand-ja[data-astro-cid-dmqpwcec] {
+    font-size: .6875rem;
+  }
+}

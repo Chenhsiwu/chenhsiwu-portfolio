@@ -1,0 +1,11 @@
+/* Soft project colors, scoped to chapter markers rather than page backgrounds. */
+article[data-project-theme="5aboa"]{--chapter-ink:#715458;--chapter-line:#c4a0a2;--chapter-number:#a4878a}
+article[data-project-theme="familysearch"]{--chapter-ink:#536746;--chapter-line:#aab89d;--chapter-number:#819072}
+article[data-project-theme="swapstyle"]{--chapter-ink:#b51b98;--chapter-line:#dea5d5;--chapter-number:#a85998}
+article[data-project-theme="ournest"]{--chapter-ink:#626b43;--chapter-line:#b5bc99;--chapter-number:#8e9674}
+article[data-project-theme="mindful-adventure"]{--chapter-ink:#586b8b;--chapter-line:#a8b8d0;--chapter-number:#8798b4}
+article[data-project-theme="kalorietrak"]{--chapter-ink:#866432;--chapter-line:#d2b380;--chapter-number:#ae8d57}
+article[data-project-theme="1984-book-covers"]{--chapter-ink:#78595a;--chapter-line:#c3a4a2;--chapter-number:#a08483}
+article[data-project-theme="green-and-sun"]{--chapter-ink:#5b6c51;--chapter-line:#adbba1;--chapter-number:#87957b}
+article[data-project-theme="handled-fan"]{--chapter-ink:#666b70;--chapter-line:#b5bbc0;--chapter-number:#8b9299}
+article[data-project-theme="the-blue"]{--chapter-ink:#4e6c87;--chapter-line:#a1b8cc;--chapter-number:#7f9ab2}

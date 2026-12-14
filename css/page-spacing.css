@@ -1,0 +1,25 @@
+/* Broad archive cards; quiet, narrower project pages. Keep mobile reading widths. */
+body.original-layout{--page-margin:clamp(44px,7.5vw,144px);--wide-content:1200px;--project-content:1040px;--case-margin:12vw;--case-visual:960px;--case-content:840px;--case-reading:600px}
+@media(min-width:761px){
+  .original-layout .home-hero{width:min(1376px,calc(100% - 2 * clamp(32px,4.25vw,72px)))}
+  .original-layout .original-archive{width:min(1344px,calc(100% - 2 * clamp(40px,5vw,84px)))}
+  .original-layout .simple-footer{width:min(1168px,calc(100% - 2 * var(--page-margin)))}
+  .original-layout .case>.hero.container{width:min(var(--case-visual),calc(100% - 2 * var(--case-margin)));max-width:none;padding-inline:0}
+  .original-layout .branding-hero{width:min(var(--case-visual),calc(100% - 2 * var(--case-margin)))}
+  .original-layout .case-head.project-introduction,.original-layout .branding-head.project-introduction,.original-layout .branding-content{width:min(var(--case-content),calc(100% - 2 * var(--case-margin) - 32px));max-width:none}
+  .original-layout .case>.body.container{width:min(var(--case-reading),calc(100% - 2 * var(--case-margin) - 32px));max-width:none;padding-inline:0}
+  .original-layout .case>.plates.container,.original-layout .case>.pager.container,.original-layout .branding-case>.pager.container{width:min(var(--case-content),calc(100% - 2 * var(--case-margin) - 32px));max-width:none;padding-inline:0}
+  .original-layout .reading-nav,.original-layout .branding-case .reading-nav{width:min(var(--case-content),calc(100% - 2 * var(--case-margin) - 32px));max-width:none}
+  .original-layout .brand-section-copy{display:block;width:min(100%,var(--case-reading));margin-inline:auto}
+  .original-layout .brand-section-copy h2{margin-bottom:24px}
+  .original-layout .brand-closing{width:min(100%,var(--case-reading));margin-inline:auto}
+  .original-layout .about-page{width:min(var(--project-content),calc(100% - 2 * var(--page-margin)))}
+  .original-layout main>.page.container{width:min(var(--project-content),calc(100% - 2 * var(--page-margin)));max-width:none;padding-inline:0}
+}
+@media(min-width:1200px){.original-layout .header-inner{width:min(1280px,calc(100% - 2 * var(--page-margin)))}}
+@media(min-width:761px) and (max-width:900px){
+  .original-layout .project-link{display:flex;flex-direction:column;align-items:stretch;gap:24px;min-height:0;padding:32px}
+  .original-layout .panel-media{height:auto;max-height:420px;aspect-ratio:1.5}
+  .original-layout .project-introduction{grid-template-columns:1fr;gap:28px}
+  .original-layout .project-introduction .facts.project-facts,.original-layout .project-introduction .branding-facts.project-facts{margin:0;padding:22px 0 0;border-left:0;border-top:1px solid #eee6df}
+}

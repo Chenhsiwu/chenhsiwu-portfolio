@@ -571,3 +571,15 @@
     width:100%
   }
 }
+
+/* Photography: keep the hero, gallery, and related photo thumbnails square. */
+.case.photo-case {
+  --radius: 0px;
+}
+
+.case.photo-case .hero-frame,
+.case.photo-case .body img,
+.case.photo-case .plates img,
+.pg[data-category="photo"] img[data-astro-cid-by4zwojz] {
+  border-radius: 0;
+}

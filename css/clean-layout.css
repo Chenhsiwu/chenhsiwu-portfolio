@@ -1,0 +1,100 @@
+/* Shared typography and spacing for the clean-layout trial. */
+body.clean-layout {
+  --max: 1280px;
+  --gutter: clamp(20px, 4vw, 48px);
+  --radius: 0px;
+}
+
+.clean-layout .site-header .nav-link {
+  font-family: var(--font-sans);
+  font-weight: 500;
+}
+
+.clean-layout .site-footer {
+  margin-top: clamp(72px, 8vw, 112px);
+  padding-top: 36px;
+  border-top-color: var(--rule);
+}
+
+.clean-layout .site-footer h2 {
+  font-family: var(--font-sans);
+  font-size: clamp(1.75rem, 3vw, 2.5rem);
+  font-weight: 500;
+  line-height: 1.25;
+}
+
+.clean-layout .site-footer .links {
+  gap: 8px;
+  font-size: 1rem;
+}
+
+.clean-layout .colophon {
+  margin-top: 40px;
+  padding-top: 16px;
+  font-size: .6875rem;
+}
+
+.clean-layout .case {
+  --font-display: var(--font-sans);
+  --pt: var(--ink);
+}
+
+.clean-layout .case .case-head .title {
+  font-size: clamp(2rem, 3.4vw, 3.25rem);
+  font-weight: 600;
+  line-height: 1.15;
+}
+
+.clean-layout .case .hero-frame,
+.clean-layout .fs-desktop-preview {
+  border-radius: 0;
+}
+
+.clean-layout .fs-desktop-preview {
+  box-shadow: none;
+}
+
+.clean-layout .case .hero .fs-hero-frame img.fs-hero-mobile {
+  border-radius: 0;
+  box-shadow: none;
+}
+
+.clean-layout .case .body .chapter-head h2 {
+  font-size: clamp(1.375rem, 2vw, 1.75rem);
+  font-weight: 600;
+}
+
+.clean-layout .fs-case .fs-eyebrow,
+.clean-layout .fs-case .fs-flow span {
+  color: var(--ink-2);
+}
+
+.clean-layout .fs-case .fs-personas > div,
+.clean-layout .fs-case .body .fs-flow li {
+  border-color: var(--rule);
+}
+
+.clean-layout .fs-case .fs-prototype-note {
+  border-color: #d6d6d6;
+  background: var(--paper-2);
+}
+
+.clean-layout .plate-grid[data-astro-cid-by4zwojz] {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 40px 28px;
+}
+
+.clean-layout .plate[data-astro-cid-by4zwojz]:nth-child(n) {
+  grid-column: auto;
+  width: 100%;
+  margin-top: 0;
+  align-self: start;
+  justify-self: stretch;
+}
+
+@media (max-width: 600px) {
+  .clean-layout .plate-grid[data-astro-cid-by4zwojz] {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 32px;
+  }
+}

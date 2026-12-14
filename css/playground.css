@@ -1,0 +1,147 @@
+/* Pixel objects drawn from the projects, on pure white editorial paper. */
+.playground {
+  margin-top: 22px;
+  max-width: 380px;
+  min-width: 0;
+}
+
+.playground-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 6px 12px;
+}
+
+.playground-head p {
+  margin: 0;
+  color: var(--ink-2);
+  font-family: var(--font-editorial);
+  font-size: .625rem;
+  letter-spacing: .02em;
+}
+
+.play-controls {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.play-controls[hidden] { display: none; }
+
+.play-controls button {
+  min-height: 32px;
+  padding: 4px 9px;
+  border: 1px solid var(--rule);
+  border-radius: 20px;
+  background: var(--paper);
+  color: var(--ink);
+  font-family: var(--font-sans);
+  font-size: .6875rem;
+  cursor: pointer;
+  transition: background-color 160ms ease, transform 160ms ease;
+}
+
+.play-controls [data-drop] span {
+  margin-left: 4px;
+  color: var(--accent);
+}
+
+.play-controls [data-restart] {
+  width: 32px;
+  padding: 0;
+  font-size: 1.125rem;
+}
+
+.play-controls button:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 3px;
+}
+
+@media (hover: hover) {
+  .play-controls button:hover { background: var(--pop-yellow); }
+}
+
+.play-controls button:active { transform: scale(.95); }
+
+.play-field {
+  position: relative;
+  width: 100%;
+  height: 176px;
+  overflow: hidden;
+  border-bottom: 1px solid var(--rule);
+}
+
+/* The links themselves are the draggable objects; the artwork is transparent. */
+.play-piece {
+  position: absolute;
+  display: block;
+  inset: 0 auto auto 0;
+  padding: 3px;
+  background: transparent;
+  border: 0;
+  border-radius: 0;
+  cursor: pointer;
+  touch-action: none;
+  user-select: none;
+  -webkit-user-drag: none;
+  text-decoration: none;
+}
+
+.piece-art {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  image-rendering: pixelated;
+  pointer-events: none;
+  transition: transform 160ms ease;
+}
+
+.play-piece:focus-visible {
+  z-index: 3;
+  outline: 2px solid var(--accent);
+  outline-offset: -2px;
+}
+
+.play-piece:focus-visible .piece-art { transform: scale(1.1); }
+
+@media (hover: hover) and (pointer: fine) {
+  .play-piece:hover { z-index: 2; }
+  .play-piece:hover .piece-art { transform: scale(1.1); }
+}
+
+.play-piece.is-dragging { cursor: grabbing; z-index: 4; }
+
+/* Real project links are available even if JavaScript is unavailable. */
+.play-field:not(.is-live) {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(48px, 1fr));
+  align-content: end;
+  gap: 4px;
+}
+
+.play-field:not(.is-live) .play-piece {
+  position: relative;
+  width: 48px;
+  height: 48px;
+  justify-self: center;
+}
+
+.play-hint {
+  margin: 7px 0 0;
+  min-height: 30px;
+  color: var(--ink-2);
+  font-size: .625rem;
+  line-height: 1.5;
+}
+
+@media (pointer: coarse) {
+  .play-controls button { min-height: 44px; }
+  .play-controls [data-restart] { width: 44px; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .play-controls button, .piece-art { transition: none; }
+  .play-piece:hover .piece-art, .play-piece:focus-visible .piece-art { transform: none; }
+  .play-controls button:active { transform: none; }
+}

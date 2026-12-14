@@ -1,0 +1,14 @@
+/* Shared project introduction, with optional fields only when supplied. */
+.original-layout :is(.case-head .title,.branding-head h1){font:700 clamp(2rem,2.9vw,2.5rem)/1.25 var(--font-display);letter-spacing:-.02em;text-wrap:initial}
+.original-layout .case-head .title{margin:0}
+.original-layout .project-summary{max-width:62ch;margin:0;color:var(--ink-2);font:400 clamp(1.125rem,1.6vw,1.375rem)/1.6 var(--font-sans)}
+.original-layout .case-head .project-summary{margin-top:-16px}
+.original-layout .branding-head .project-summary{margin-top:16px}
+.original-layout :is(.case .facts,.branding-facts).project-facts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px 36px;width:100%;margin:0;padding:24px 0;border-top:1px solid var(--rule);border-bottom:1px solid var(--rule)}
+.original-layout .branding-head .branding-facts.project-facts{margin-top:32px}
+.original-layout :is(.case .fact,.branding-facts .fact).project-fact{display:block;max-width:none;min-width:0;margin:0;padding:0;border:0}
+.original-layout .project-facts .project-fact dt{margin:0 0 8px;padding:0;color:var(--ink-2);font:700 .75rem/1.5 var(--font-sans);letter-spacing:.1em;text-transform:uppercase}
+.original-layout .project-facts .project-fact dd{margin:0;font:400 1rem/1.7 var(--font-sans);overflow-wrap:anywhere}
+.original-layout .branding-tagline{max-width:920px;margin-top:28px;color:var(--ink);font:400 1.125rem/1.8 var(--font-sans)}
+@media(max-width:800px){.original-layout :is(.case .facts,.branding-facts).project-facts{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:640px){.original-layout :is(.case .facts,.branding-facts).project-facts{grid-template-columns:1fr;gap:22px;padding:22px 0}.original-layout .project-facts .project-fact dd{font-size:1rem}.original-layout .case-head .project-summary{margin-top:-16px}.original-layout .branding-tagline{font-size:1.0625rem}}

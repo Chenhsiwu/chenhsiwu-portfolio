@@ -29,7 +29,7 @@
     }
   });
 
-  matchMedia('(min-width: 861px)').addEventListener('change', (event) => {
+  matchMedia('(min-width: 1051px)').addEventListener('change', (event) => {
     if (event.matches) setMenuOpen(false);
   });
 })();

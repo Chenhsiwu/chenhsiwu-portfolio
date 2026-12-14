@@ -1,0 +1,117 @@
+/* A restrained magazine system shared by the index and project pages. */
+body.magazine-layout {
+  --max: 1360px;
+  --gutter: clamp(20px, 4vw, 48px);
+  --radius: 0px;
+  --paper: #ffffff;
+  --paper-2: #ffffff;
+  --ink: #29364b;
+  --ink-2: #586174;
+  --rule: rgb(41 54 75 / 18%);
+  --accent: #30488e;
+  --blue: #30488e;
+  --pop-pink: #ef38c9;
+  --pop-red: #cc3838;
+  --pop-yellow: #ffd000;
+  --pop-blue: #30488e;
+  --font-editorial: "SFMono-Regular", Consolas, "Liberation Mono", monospace;
+}
+
+.magazine-layout .site-header {
+  border-bottom-color: var(--rule);
+}
+
+.magazine-layout .site-header .nav-link {
+  font-family: var(--font-sans);
+  font-weight: 500;
+}
+
+.magazine-layout .site-footer {
+  margin-top: clamp(72px, 8vw, 112px);
+  padding-top: 32px;
+  border-top-color: var(--ink);
+  background: var(--paper);
+}
+
+.magazine-layout .site-footer h2 {
+  font-family: var(--font-display);
+  font-size: clamp(2rem, 3.7vw, 3.25rem);
+  font-weight: 700;
+  line-height: 1.05;
+}
+
+.magazine-layout .site-footer .links {
+  gap: 8px;
+  font-size: 1rem;
+}
+
+.magazine-layout .colophon {
+  margin-top: 40px;
+  padding-top: 16px;
+  font-size: .6875rem;
+}
+
+.magazine-layout .case {
+  --pt: var(--ink);
+}
+
+.magazine-layout .case .case-head .title {
+  font-size: clamp(2.25rem, 4vw, 3.5rem);
+  font-weight: 700;
+  line-height: 1.1;
+}
+
+.magazine-layout .case .hero-frame,
+.magazine-layout .fs-desktop-preview {
+  border-radius: 0;
+  background: #fff;
+}
+
+.magazine-layout .fs-desktop-preview {
+  box-shadow: none;
+}
+
+.magazine-layout .case .hero .fs-hero-frame img.fs-hero-mobile {
+  border-radius: 0;
+  box-shadow: none;
+}
+
+.magazine-layout .case .body .chapter-head h2 {
+  font-size: clamp(1.5rem, 2vw, 1.875rem);
+  font-weight: 700;
+}
+
+.magazine-layout .fs-case .fs-eyebrow,
+.magazine-layout .fs-case .fs-flow span {
+  color: var(--ink-2);
+}
+
+.magazine-layout .fs-case .fs-personas > div,
+.magazine-layout .fs-case .body .fs-flow li {
+  border-color: var(--rule);
+}
+
+.magazine-layout .fs-case .fs-prototype-note {
+  border-color: #d6d6d6;
+  background: var(--paper-2);
+}
+
+.magazine-layout .plate-grid[data-astro-cid-by4zwojz] {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 40px 32px;
+}
+
+.magazine-layout .plate[data-astro-cid-by4zwojz]:nth-child(n) {
+  grid-column: auto;
+  width: 100%;
+  margin-top: 0;
+  align-self: start;
+  justify-self: stretch;
+}
+
+@media (max-width: 720px) {
+  .magazine-layout .plate-grid[data-astro-cid-by4zwojz] {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 32px;
+  }
+}

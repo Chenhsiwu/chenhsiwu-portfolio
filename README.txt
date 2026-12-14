@@ -17,6 +17,7 @@ Stylesheets
   css/project.css         Individual project pages
   css/about.css           About page
   css/resume.css          Resume page
+  css/familysearch.css    FamilySearch internship case study
 
 JavaScript
   js/site.js              Shared mobile navigation
@@ -32,3 +33,6 @@ They are ordinary HTML data attributes and require no framework or runtime.
 Keep each attribute paired with its matching CSS selector when editing.
 
 Existing external image and Google Fonts URLs are preserved.
+
+Local project images
+  assets/images/familysearch/  Screenshots from the internship presentation

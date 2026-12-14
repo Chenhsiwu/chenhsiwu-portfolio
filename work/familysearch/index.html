@@ -1,0 +1,160 @@
+<!DOCTYPE html><html lang="en"> <head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>FamilySearch Places — UI Case Study | Chen-Hsi Wu</title><meta name="description" content="A four-month UX Design internship at FamilySearch: redesigning place search, map layers, boundaries, and nearby exploration through user interviews and iteration."><meta property="og:title" content="FamilySearch Places — UI Case Study"><meta property="og:description" content="A four-month UX Design internship at FamilySearch: redesigning place search, map layers, boundaries, and nearby exploration through user interviews and iteration."><meta property="og:image" content="https://chenhsiwu.github.io/chenhsiwu-portfolio/assets/images/familysearch/cover.webp?v=neutral-cover"><meta name="twitter:card" content="summary_large_image"><meta name="theme-color" content="#ffffff">
+<link rel="icon" href="../../favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preconnect" href="https://framerusercontent.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Raleway:wght@300;400;500;600;700&family=Baloo+2:wght@700;800&family=Roboto:ital,wght@0,400;0,500;0,700;1,400&display=swap">
+<link rel="stylesheet" href="../../css/global.css?v=portfolio">
+<link rel="stylesheet" href="../../css/project.css?v=photo-square">
+<link rel="stylesheet" href="../../css/familysearch.css?v=neutral-cover">
+<script src="../../js/site.js" defer></script>
+<link rel="stylesheet" href="../../css/playground.css?v=original-1">
+<link rel="stylesheet" href="../../css/original-layout.css?v=pixel-entry-1">
+<script src="../../js/playground.js?v=5aboa-1" defer></script>
+<script src="../../js/interactions.js?v=original-1" defer></script>
+<link rel="stylesheet" href="../../css/project-consistency.css?v=2">
+<link rel="stylesheet" href="../../css/case-interactions.css?v=9">
+<link rel="stylesheet" href="../../css/project-accents.css?v=2">
+<script src="../../js/case-interactions.js?v=4" defer></script>
+<link rel="stylesheet" href="../../css/page-spacing.css?v=2">
+<link rel="stylesheet" href="../../css/design-details.css?v=4">
+<script src="../../js/design-details.js?v=3" defer></script>
+</head> <body class="original-layout"> <a class="skip-link" href="#main">Skip to content</a> <header class="site-header"><div class="header-inner">
+      <a class="brand" href="../../index.html" aria-label="Chen Hsi Wu, home">Chen Hsi Wu</a>
+      <nav class="primary-nav" aria-label="Main"><a class="nav-link" href="../../index.html#work" data-filter="all">All Works</a><a class="nav-link" href="../../category/uxui/index.html" data-filter="uxui">UX / UI</a><a class="nav-link" href="../../category/graphic-design/index.html" data-filter="graphic-design">Graphic Design</a><a class="nav-link" href="../../category/photo/index.html" data-filter="photo">Photography</a><a class="nav-link" href="../../category/others/index.html" data-filter="others">Others</a><a class="nav-link" href="../../about/index.html">About Me</a><a class="nav-link" href="../../resume/index.html">Resume</a><a class="nav-link ext" href="https://www.linkedin.com/in/chenhsiwu/" target="_blank" rel="noopener">LinkedIn</a></nav>
+      <button class="menu-btn" type="button" aria-controls="mobile-menu" aria-expanded="false"><span class="open-label">Menu</span><span class="close-label">Close</span></button>
+    </div><div class="sheet" id="mobile-menu" hidden><nav aria-label="Mobile"><a class="nav-link" href="../../index.html#work" data-filter="all">All Works</a><a class="nav-link" href="../../category/uxui/index.html" data-filter="uxui">UX / UI</a><a class="nav-link" href="../../category/graphic-design/index.html" data-filter="graphic-design">Graphic Design</a><a class="nav-link" href="../../category/photo/index.html" data-filter="photo">Photography</a><a class="nav-link" href="../../category/others/index.html" data-filter="others">Others</a><a class="nav-link" href="../../about/index.html">About Me</a><a class="nav-link" href="../../resume/index.html">Resume</a><a class="nav-link ext" href="https://www.linkedin.com/in/chenhsiwu/" target="_blank" rel="noopener">LinkedIn</a></nav></div></header>   <main id="main">
+<article class="case fs-case" style="--p: #799b37" data-astro-cid-by4zwojz data-project-theme="familysearch">
+  <figure class="hero container fs-hero" data-astro-cid-by4zwojz>
+    <div class="hero-frame fs-hero-frame" data-astro-cid-by4zwojz>
+      <div class="fs-desktop-preview"><img src="../../assets/images/familysearch/search-details.webp" width="844" height="528" alt="Redesigned FamilySearch Places with search results, place details, a timeline, and a map visible together" fetchpriority="high" decoding="async" data-astro-cid-by4zwojz></div>
+      <img class="fs-hero-mobile" src="../../assets/images/familysearch/mobile-search.webp" width="430" height="930" alt="Mobile Places interface with the map above a search panel" decoding="async" data-astro-cid-by4zwojz>
+    </div>
+    <figcaption data-astro-cid-by4zwojz><span class="fig-no">Fig. 00</span> FamilySearch Places, desktop and mobile redesign concepts</figcaption>
+  </figure><header class="case-head container project-introduction" data-astro-cid-by4zwojz><div class="project-intro-copy"><p class="project-type">UX/UI DESIGN</p><h1 class="title" data-astro-cid-by4zwojz>FamilySearch Places</h1><p class="project-summary">Helping family historians explore beyond a place name.</p><p class="intro" data-astro-cid-by4zwojz>During my internship at FamilySearch, I redesigned Places around the people who research historical locations and the administrators who maintain place data. Through interviews and iteration, I brought search, place details, and geographic context into one <mark class="case-keyword" data-tone="project">map-centered experience</mark>.</p><p class="stat" data-astro-cid-by4zwojz><strong data-astro-cid-by4zwojz>4</strong><span data-astro-cid-by4zwojz>months of listening to users, rebuilding workflows, and refining a prototype</span></p><p class="fs-project-links"><a class="text-link" href="#redesign">Explore the redesign ↓</a><a class="text-link" href="https://www.figma.com/deck/ZQrvBxT3dPqnpwRhRI6CKP/Intern-Demo" target="_blank" rel="noopener">View intern demo ↗</a></p></div><dl class="facts project-facts"><div class="fact project-fact"><dt class="meta-label">Role</dt><dd>UX Design Intern</dd></div><div class="fact project-fact"><dt class="meta-label">Team</dt><dd>UX Platform Team<br>Standards &amp; Authority</dd></div><div class="fact project-fact"><dt class="meta-label">Duration</dt><dd>4 months</dd></div><div class="fact project-fact"><dt class="meta-label">Focus</dt><dd>User interviews, interaction design, responsive UI, prototyping</dd></div><div class="fact project-fact"><dt class="meta-label">Work</dt><dd>Research-led redesign &amp; interactive prototype</dd></div></dl></header>
+
+
+
+  <nav class="reading-nav" aria-label="Case study sections" hidden><details class="reading-menu"><summary><span class="reading-eyebrow">On this page</span><span class="reading-current-index">01</span><span class="reading-current">Context</span><svg class="reading-chevron" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><path d="m4 6 4 4 4-4"/></svg></summary><div class="reading-links"><a href="#context"><span class="reading-index">01</span><span>Context</span></a><a href="#research"><span class="reading-index">02</span><span>Research</span></a><a href="#redesign"><span class="reading-index">03</span><span>Redesign</span></a><a href="#layers-and-boundaries"><span class="reading-index">04</span><span>Map layers</span></a><a href="#nearby-places"><span class="reading-index">05</span><span>Nearby places</span></a><a href="#responsive-design"><span class="reading-index">06</span><span>Responsive UI</span></a><a href="#reflection"><span class="reading-index">07</span><span>Reflection</span></a></div></details></nav><div class="body container" data-astro-cid-by4zwojz>
+    <section class="chapter" id="context">
+      <header class="chapter-head"><span class="chapter-no">01</span><h2>One tool, two kinds of users</h2></header>
+      <div class="chapter-body">
+        <p>FamilySearch Places helps people research historical and modern locations. A place connects to more than a point on a map: it has names, time periods, jurisdictions, and records that can guide family research.</p>
+        <p>I worked on the UX Platform Team — Standards &amp; Authority. My work centered on <mark class="case-keyword" data-tone="insight">interviewing people who use Places</mark>, then rebuilding the experience around what I learned.</p>
+        <div class="fs-personas">
+          <div><p class="meta-label">Researchers</p><h3>Follow the history of a place</h3><p>Genealogists use place information to support family research and understand the geographic context around a record.</p></div>
+          <div><p class="meta-label">Administrators</p><h3>Keep place data useful</h3><p>Administrators maintain and correct the underlying place data. Their perspective also informed the redesign.</p></div>
+        </div>
+        <h3>The design question</h3>
+        <blockquote><p>How do you help someone explore a place when they don’t know the exact location?</p></blockquote>
+      </div>
+    </section>
+
+    <section class="chapter" id="research">
+      <header class="chapter-head"><span class="chapter-no">02</span><h2>Start with how people research</h2></header>
+      <div class="chapter-body">
+        <p>In the existing Places experience, search sat on the left, while a selected place’s details appeared below the map. A <mark class="case-keyword" data-tone="project">radius search</mark> existed, but <mark class="case-keyword" data-tone="project">neighboring places</mark> and boundaries were not available as part of that exploration.</p>
+        <div class="fs-comparison">
+          <figure><a href="../../assets/images/familysearch/original-places.webp" target="_blank" rel="noopener" aria-label="Open the original Places interface at full size"><img src="../../assets/images/familysearch/original-places.webp" width="952" height="547" alt="Original Places interface with search on the left and place details below the map" loading="lazy" decoding="async"></a><figcaption><span class="fig-no">Fig. 01</span> The production Places interface I started with</figcaption></figure>
+          <figure><a href="../../assets/images/familysearch/historical-map.webp" target="_blank" rel="noopener" aria-label="Open the England Jurisdictions map at full size"><img src="../../assets/images/familysearch/historical-map.webp" width="952" height="547" alt="England Jurisdictions 1851 map with geographic boundaries and a side panel" loading="lazy" decoding="async"></a><figcaption><span class="fig-no">Fig. 02</span> England Jurisdictions 1851, a reference for the redesign</figcaption></figure>
+        </div>
+        <h3>What interviews brought into focus</h3>
+        <p>Boundaries, layers, and nearby places were things users cared about. These needs suggested a way to bring the strengths of the two map experiences together.</p>
+        <p>I explored a layout that gave most of the screen to the map, with information in a side panel. England Jurisdictions’ layout helped inform that direction, alongside references from Google Maps, Apple Maps, and historical maps.</p>
+        <ul><li><strong><mark class="case-keyword" data-tone="project">Keep the map central</mark>:</strong> give geographic exploration room to work.</li><li><strong>Bring information alongside it:</strong> connect search results and place details with their location.</li><li><strong>Support the next step:</strong> help researchers continue into nearby and neighboring places.</li></ul>
+      </div>
+    </section>
+
+    <section class="chapter" id="redesign">
+      <header class="chapter-head"><span class="chapter-no">03</span><h2>Search without losing the map</h2></header>
+      <div class="chapter-body">
+        <p>I reorganized search into a side panel. In the prototype, typing a place brings matching locations onto the map; selecting a result opens a <mark class="case-keyword" data-tone="project">split view</mark> with the place’s details, timeline, results, and map together.</p>
+        <ol class="fs-flow"><li><span>01</span><strong>Search a place</strong><p>Start with the name or location you know.</p></li><li><span>02</span><strong>See the matches</strong><p>Use the map to understand where results are.</p></li><li><span>03</span><strong>Explore the details</strong><p>Keep the timeline and geographic context in view.</p></li></ol>
+        <figure class="fig-wide"><a href="../../assets/images/familysearch/search-results.webp" target="_blank" rel="noopener" aria-label="Open the redesigned search interface at full size"><img src="../../assets/images/familysearch/search-results.webp" width="844" height="528" alt="Searching for Rexburg in the redesigned side panel, with matching places marked on the map" loading="lazy" decoding="async"></a><figcaption><span class="fig-no">Fig. 03</span> Search results appear alongside their geographic context</figcaption></figure>
+        <figure class="fig-wide"><a href="../../assets/images/familysearch/search-details.webp" target="_blank" rel="noopener" aria-label="Open the split-view place details at full size"><img src="../../assets/images/familysearch/search-details.webp" width="844" height="528" alt="Split view showing the selected Rexburg place, its time period, search results, and map" loading="lazy" decoding="async"></a><figcaption><span class="fig-no">Fig. 04</span> Place details, timeline, and results share one workspace</figcaption></figure>
+      </div>
+    </section>
+
+    <section class="chapter" id="layers-and-boundaries">
+      <header class="chapter-head"><span class="chapter-no">04</span><h2>Make geographic relationships visible</h2></header>
+      <div class="chapter-body">
+        <p>For genealogy research, understanding a place also means understanding the jurisdictions around it. I grouped map tools into a toolbar and added <mark class="case-keyword" data-tone="project">boundary overlays</mark> that can be controlled both on the map and in place details.</p>
+        <figure class="fig-wide"><a href="../../assets/images/familysearch/boundaries-map.webp" target="_blank" rel="noopener" aria-label="Open administrative boundary overlays at full size"><img src="../../assets/images/familysearch/boundaries-map.webp" width="949" height="525" alt="Rexburg place details with administrative boundary toggles and the corresponding boundaries drawn on the map" loading="lazy" decoding="async"></a><figcaption><span class="fig-no">Fig. 05</span> Boundary information connects directly to the map</figcaption></figure>
+        <div class="fs-detail-pair">
+          <figure><img src="../../assets/images/familysearch/map-layers.webp" width="387" height="615" alt="Map layer picker offering map, satellite, borders, more layers, and a terrain overlay" loading="lazy" decoding="async"><figcaption><span class="fig-no">Fig. 06</span> A dedicated home for map layers</figcaption></figure>
+          <figure><img src="../../assets/images/familysearch/boundary-menu.webp" width="336" height="381" alt="Boundaries menu with All, County, and City or Town options" loading="lazy" decoding="async"><figcaption><span class="fig-no">Fig. 07</span> Choose which boundary types to show</figcaption></figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="chapter" id="nearby-places">
+      <header class="chapter-head"><span class="chapter-no">05</span><h2>Explore beyond the pin</h2></header>
+      <div class="chapter-body">
+        <p>If a search does not uncover the right place, the next useful lead may be a nearby city, county, or parish. I designed Nearby Places with two ways to keep exploring.</p>
+        <ul><li><strong>Radius Search:</strong> search by distance, filter place categories, and see a live search boundary.</li><li><strong>Neighboring Places:</strong> find administratively adjacent places, such as the next county or parish.</li></ul>
+        <figure class="fig-wide"><a href="../../assets/images/familysearch/nearby-places.webp" target="_blank" rel="noopener" aria-label="Open the Nearby Places design at full size"><img src="../../assets/images/familysearch/nearby-places.webp" width="844" height="528" alt="Nearby Places radius search with category filters, a distance slider, and places grouped on the map" loading="lazy" decoding="async"></a><figcaption><span class="fig-no">Fig. 08</span> Radius search supports exploration beyond the original result</figcaption></figure>
+        <aside class="fs-prototype-note"><p class="meta-label">Prototype concept · Ask AI</p><p>I also explored quick questions about a place’s history. The answers in this prototype were mocked; the screen illustrates an interaction concept.</p></aside>
+        <figure class="fig-wide"><a href="../../assets/images/familysearch/ask-ai-prototype.webp" target="_blank" rel="noopener" aria-label="Open the Ask AI prototype concept at full size"><img src="../../assets/images/familysearch/ask-ai-prototype.webp" width="844" height="528" alt="Ask AI prototype concept with suggested place-history questions beside a map; responses were mocked" loading="lazy" decoding="async"></a><figcaption><span class="fig-no">Fig. 09</span> A mocked question-and-answer concept for place exploration</figcaption></figure>
+      </div>
+    </section>
+
+    <section class="chapter" id="responsive-design">
+      <header class="chapter-head"><span class="chapter-no">06</span><h2>Make room for smaller screens</h2></header>
+      <div class="chapter-body">
+        <p>User studies happen on phones too. I adapted the experience for mobile, placing the map above the search panel so both remain part of the workflow on a narrower screen.</p>
+        <figure class="fs-mobile-view"><a href="../../assets/images/familysearch/mobile-search.webp" target="_blank" rel="noopener" aria-label="Open the mobile redesign at full size"><img src="../../assets/images/familysearch/mobile-search.webp" width="430" height="930" alt="Mobile FamilySearch Places concept with a map, Nearby Places button, search results, and bottom navigation" loading="lazy" decoding="async"></a><figcaption><span class="fig-no">Fig. 10</span> Map and search on mobile</figcaption></figure>
+      </div>
+    </section>
+
+    <section class="chapter" id="reflection">
+      <header class="chapter-head"><span class="chapter-no">07</span><h2>What I took from the internship</h2></header>
+      <div class="chapter-body">
+        <p>This project brought user interviews, interface design, and interactive prototyping together over four months. I worked with the Zion-UI / Frontier design system, used Figma for handoff, and built spec-driven prototypes to explore the redesigned workflows.</p>
+        <h3>Designing for the relationships behind the data</h3>
+        <p>I learned that genealogy design depends on understanding historical and geographic relationships. Small changes to how that information is organized can make complex data easier to understand.</p>
+        <p>The work also taught me to translate interviews into design changes, recognize when to revert an experiment, and present the iterations behind a decision.</p>
+        <h3>What I would validate next</h3>
+        <p>The next step would be <mark class="case-keyword" data-tone="insight">further usability testing</mark>: can people find the features they need, and do boundary and Nearby Places tools help them identify places they were uncertain about? I would evaluate those tasks in a real research workflow.</p>
+        <p><a class="text-link" href="https://www.figma.com/deck/ZQrvBxT3dPqnpwRhRI6CKP/Intern-Demo" target="_blank" rel="noopener">View the original intern demo in Figma ↗</a></p>
+        <p class="fs-credit">With thanks to the FamilySearch UX Platform Team — Standards &amp; Authority.</p>
+      </div>
+    </section>
+  </div>
+
+  <nav class="pager container" aria-label="More projects" data-astro-cid-by4zwojz><a href="../../work/the-blue/index.html" class="pg pg-previous" data-category="photo" data-astro-cid-by4zwojz><span class="meta-label" data-astro-cid-by4zwojz>← Previous project</span><span class="pg-row" data-astro-cid-by4zwojz><img src="https://framerusercontent.com/images/Lc41s7u2DoZKf72mE3TELmnUiM.png?scale-down-to=1600" alt="" width="240" height="180" loading="lazy" data-astro-cid-by4zwojz><strong data-astro-cid-by4zwojz>The Blue</strong></span></a><a href="../../work/swapstyle/index.html" class="pg pg-next" data-category="uxui" data-astro-cid-by4zwojz><span class="meta-label" data-astro-cid-by4zwojz>Next project →</span><span class="pg-row" data-astro-cid-by4zwojz><img src="https://framerusercontent.com/images/Rl2zTv4ykt8T1XLM8ERESRS5r4o.png?scale-down-to=1600" alt="" width="240" height="180" loading="lazy" data-astro-cid-by4zwojz><strong data-astro-cid-by4zwojz>SwapStyle</strong></span></a></nav>
+</article>
+
+</main> <footer class="simple-footer" id="contact"><p>© 2026 Chen-Hsi Wu</p><nav class="footer-links" aria-label="Footer">
+      <a href="../../about/index.html">About Me</a><a href="../../resume/index.html">Resume</a>
+      <a href="https://www.linkedin.com/in/chenhsiwu/" target="_blank" rel="noopener">LinkedIn ↗</a>
+      <button class="play-opener" type="button" data-open-playroom>Play with my work ↗</button>
+    </nav></footer>  <dialog class="playroom" id="project-playroom" aria-labelledby="playroom-title">
+      <div class="playroom-head"><h2 id="playroom-title">Little pieces of my work</h2><button class="playroom-close" type="button" data-close-playroom aria-label="Close project playground">×</button></div>
+      <p class="playroom-intro">Pick a piece to explore a project, or drag one around. Just for fun.</p><div class="playground" data-playground role="group" aria-label="Little pieces of my work">
+  <div class="playground-head">
+    <p>Pieces of my work.</p>
+    <div class="play-controls" hidden>
+      <button type="button" data-drop aria-label="Drop another project piece">Drop one <span aria-hidden="true">↓</span></button>
+      <button type="button" data-restart aria-label="Start the project pieces again"><span aria-hidden="true">↻</span></button>
+    </div>
+  </div>
+  <div class="play-field" data-play-field>
+    <a class="play-piece" data-project="familysearch" href="../../work/familysearch/index.html" aria-label="FamilySearch Places — Places map marker" title="FamilySearch Places — Places map marker" draggable="false"><img class="piece-art" src="../../assets/images/project-pieces/familysearch.svg" alt="" width="48" height="48" draggable="false"></a>
+    <a class="play-piece" data-project="1984-book-covers" href="../../work/1984-book-covers/index.html" aria-label="1984 — Conceptual Book Covers — 1984 book" title="1984 — Conceptual Book Covers — 1984 book" draggable="false"><img class="piece-art" src="../../assets/images/project-pieces/1984-book-covers.svg" alt="" width="48" height="48" draggable="false"></a>
+    <a class="play-piece" data-project="swapstyle" href="../../work/swapstyle/index.html" aria-label="SwapStyle — Sunglasses flower" title="SwapStyle — Sunglasses flower" draggable="false"><img class="piece-art" src="../../assets/images/project-pieces/swapstyle.svg?v=blue-camera-5" alt="" width="48" height="48" draggable="false"></a>
+    <a class="play-piece" data-project="5aboa" href="../../work/5aboa/index.html" aria-label="5aboa — Breakfast burger logo" title="5aboa — Breakfast burger logo" draggable="false"><img class="piece-art" src="../../assets/images/project-pieces/5aboa.svg" alt="" width="48" height="48" draggable="false"></a>
+<a class="play-piece" data-project="ournest" href="../../work/ournest/index.html" aria-label="OurNest — Little Sprout" title="OurNest — Little Sprout" draggable="false"><img class="piece-art" src="../../assets/images/project-pieces/ournest.svg?v=blue-camera-5" alt="" width="48" height="48" draggable="false"></a>
+    <a class="play-piece" data-project="mindful-adventure" href="../../work/mindful-adventure/index.html" aria-label="Mindful Adventure — Bud flower" title="Mindful Adventure — Bud flower" draggable="false"><img class="piece-art" src="../../assets/images/project-pieces/mindful-adventure.svg" alt="" width="48" height="48" draggable="false"></a>
+    <a class="play-piece" data-project="kalorietrak" href="../../work/kalorietrak/index.html" aria-label="KalorieTrak — Nutrition dashboard" title="KalorieTrak — Nutrition dashboard" draggable="false"><img class="piece-art" src="../../assets/images/project-pieces/kalorietrak.svg" alt="" width="48" height="48" draggable="false"></a>
+    <a class="play-piece" data-project="green-and-sun" href="../../work/green-and-sun/index.html" aria-label="Green &amp; Sun — Glass bottle" title="Green &amp; Sun — Glass bottle" draggable="false"><img class="piece-art" src="../../assets/images/project-pieces/green-and-sun.svg" alt="" width="48" height="48" draggable="false"></a>
+    <a class="play-piece" data-project="handled-fan" href="../../work/handled-fan/index.html" aria-label="Handled Fan — Pumpkin fan" title="Handled Fan — Pumpkin fan" draggable="false"><img class="piece-art" src="../../assets/images/project-pieces/handled-fan.svg" alt="" width="48" height="48" draggable="false"></a>
+    <a class="play-piece" data-project="the-blue" href="../../work/the-blue/index.html" aria-label="The Blue — Blue pixel camera" title="The Blue — Blue pixel camera" draggable="false"><img class="piece-art" src="../../assets/images/project-pieces/the-blue.svg?v=blue-camera-5" alt="" width="48" height="48" draggable="false"></a>
+  </div>
+  <p class="play-hint">Click a piece to explore · Drag to play.</p>
+</div>
+
+    </dialog><dialog class="image-viewer" id="image-viewer" aria-labelledby="image-viewer-title" aria-describedby="image-viewer-help">
+<header class="image-viewer-head"><div class="image-viewer-context"><h2 id="image-viewer-title">FamilySearch Places</h2><p class="image-viewer-count" aria-live="polite"></p></div><div class="image-viewer-tools"><button class="viewer-zoom" type="button" data-viewer-zoom aria-pressed="false">Zoom in</button><button type="button" data-viewer-close aria-label="Close image viewer"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18"/></svg></button></div></header>
+<div class="image-viewer-stage"><img alt="" decoding="async"><p class="image-viewer-status" role="status" hidden></p></div>
+<footer class="image-viewer-footer"><p class="image-viewer-caption"></p><div class="image-viewer-arrows"><button type="button" data-viewer-previous aria-label="Previous image"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m14 6-6 6 6 6"/></svg></button><button type="button" data-viewer-next aria-label="Next image"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m10 6 6 6-6 6"/></svg></button></div></footer>
+<p class="sr-only" id="image-viewer-help">Use the left and right arrow keys to browse images. Press Escape to close. When zoomed in, arrow keys scroll the image.</p></dialog></body></html>

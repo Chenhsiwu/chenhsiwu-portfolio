@@ -1,0 +1,26 @@
+/* Editorial emphasis follows the work, rather than adding more UI. */
+[data-project-theme]{--keyword-ink:var(--chapter-ink,#586b85);--keyword-note:#88613c}
+[data-project-theme="swapstyle"]{--keyword-ink:#c500a6;--keyword-note:#c500a6}
+[data-project-theme="5aboa"]{--keyword-ink:#a1535b}
+[data-project-theme="familysearch"]{--keyword-ink:#577442}
+[data-project-theme="ournest"]{--keyword-ink:#6b743e}
+[data-project-theme="mindful-adventure"]{--keyword-ink:#5474a2}
+[data-project-theme="kalorietrak"]{--keyword-ink:#896329}
+.original-layout mark.case-keyword{background:transparent;color:var(--keyword-ink);font-weight:700}
+.original-layout mark.case-keyword[data-tone="insight"]{color:var(--keyword-note)}
+
+@media(prefers-reduced-motion:no-preference){
+  .has-scroll-motion .hero-backdrop{scale:var(--hero-layer-scale,1);translate:0 var(--hero-layer-drift,0px);transform-origin:50% 0%}
+  .has-scroll-motion .hero-backdrop img{position:relative;top:-80px;height:calc(100% + 160px);translate:0 var(--hero-drift,0px);scale:var(--hero-photo-scale,1.065);transform-origin:50% 35%;animation:hero-photo-arrive 1400ms cubic-bezier(.22,1,.36,1) both}
+  .has-scroll-motion .hero-message{translate:0 var(--hero-copy-drift,0px)}
+  .has-scroll-motion .hero-message h1 span{animation:hero-line-arrive 850ms cubic-bezier(.22,1,.36,1) both}
+  .has-scroll-motion .hero-message h1 span:nth-child(2){animation-delay:100ms}
+  .has-scroll-motion .hero-message h1 span:nth-child(3){animation-delay:200ms}
+  .has-scroll-motion .original-archive[data-view="large"] .project-panel{translate:0 var(--card-drift,0px)}
+}
+@keyframes hero-photo-arrive{from{transform:scale(1.1);opacity:.45}to{transform:scale(1);opacity:1}}
+@keyframes hero-line-arrive{from{transform:translateY(22px);opacity:0}to{transform:translateY(0);opacity:1}}
+@media(prefers-reduced-motion:reduce){
+  .original-layout .hero-backdrop,.original-layout .hero-backdrop img,.original-layout .hero-message,.original-layout .project-panel{translate:none!important}
+  .original-layout .hero-backdrop,.original-layout .hero-backdrop img{scale:none!important}
+}
