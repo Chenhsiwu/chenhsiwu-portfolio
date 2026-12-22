@@ -18,9 +18,9 @@
   let previousOverflow = '';
   const imageUrl = url => /\.(?:png|jpe?g|webp|gif|avif|svg)(?:[?#]|$)/i.test(url);
   function sourceFor(image, anchor) {
-    if (anchor && imageUrl(anchor.href)) return anchor.href;
-    const url = new URL(image.getAttribute('src'), location.href);
-    if (url.hostname === 'framerusercontent.com') url.searchParams.set('scale-down-to', '2048');
+    const url = new URL(anchor && imageUrl(anchor.href) ? anchor.href : image.getAttribute('src'), location.href);
+    // The dialog can zoom: use the original asset instead of capping it at 2048px.
+    if (url.hostname === 'framerusercontent.com') url.searchParams.delete('scale-down-to');
     return url.href;
   }
   function resetZoom() {

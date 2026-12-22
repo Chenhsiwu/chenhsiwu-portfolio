@@ -1,0 +1,16 @@
+.flowfinder-case{--flow-ink:#2f4c67;--flow-rule:#d9e0e7}
+.flowfinder-case .fs-project-links{display:flex;flex-wrap:wrap;gap:12px 24px;margin-top:24px;font-size:.9375rem}
+.flowfinder-case .fs-project-links a{text-underline-offset:5px}
+.flow-step-list{display:grid;grid-template-columns:1fr;gap:20px;list-style:none;padding:0!important;margin:28px 0}
+.flow-step-list li{display:grid;grid-template-columns:32px minmax(0,1fr);gap:16px;border-top:1px solid var(--flow-rule);padding-top:18px}
+.flow-step-index{color:var(--flow-ink);font-size:.8125rem;font-weight:700}
+.flow-step-list strong{display:block;margin-bottom:5px;color:var(--flow-ink)}
+.flow-note{border-left:2px solid #b9c8d5;padding-left:22px;margin:28px 0;color:#596572}
+.flow-status-list{display:grid;grid-template-columns:1fr 1fr;gap:14px 24px;margin:28px 0}
+.flow-status-list>div{display:flex;align-items:center;gap:12px;font-size:.875rem;line-height:1.5}
+.flow-status-symbol{display:inline-block;flex:none;width:15px;height:15px;border:2px solid currentColor;border-radius:50%;color:var(--status-color)}
+.flow-status-symbol.solid{background:currentColor}
+.flow-status-symbol.half{background:linear-gradient(90deg,currentColor 50%,transparent 50%)}
+.flow-status-symbol.dashed{border-style:dashed}
+.original-layout .flowfinder-case .body .flow-source-note{font-size:.875rem;color:#626d78}
+@media(max-width:420px){.flow-status-list{grid-template-columns:1fr}}

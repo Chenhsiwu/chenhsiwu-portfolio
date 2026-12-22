@@ -12,6 +12,7 @@
     ['familysearch', 'FamilySearch Places', 'Places map marker'],
     ['1984-book-covers', '1984 — Conceptual Book Covers', '1984 book'],
     ['swapstyle', 'SwapStyle', 'Sunglasses flower'],
+    ['flowfinder', 'Flowfinder', 'Focus timer'],
     ['5aboa', '5aboa', 'Breakfast burger logo'],
     ['ournest', 'OurNest', 'Little Sprout'],
     ['mindful-adventure', 'Mindful Adventure', 'Bud flower'],
