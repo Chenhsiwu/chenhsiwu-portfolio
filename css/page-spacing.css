@@ -1,5 +1,7 @@
 /* Broad archive cards; quiet, narrower project pages. Keep mobile reading widths. */
 body.original-layout{--page-margin:clamp(44px,7.5vw,144px);--wide-content:1200px;--project-content:1040px;--case-margin:12vw;--case-visual:960px;--case-content:840px;--case-reading:600px}
+/* Gallery widths need automatic side margins, including on mobile. */
+.original-layout .case>.plates.container{margin-inline:auto}
 @media(min-width:761px){
   .original-layout .home-hero{width:min(1376px,calc(100% - 2 * clamp(32px,4.25vw,72px)))}
   .original-layout .original-archive{width:min(1344px,calc(100% - 2 * clamp(40px,5vw,84px)))}
