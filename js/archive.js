@@ -16,7 +16,7 @@
   const cards = [...archive.querySelectorAll('.project-panel')];
   const filters = [...document.querySelectorAll('[data-filter]')];
   const hero = document.querySelector('.home-hero');
-  const extra = archive.querySelector('[data-only="others"]');
+  const categorySections = [...archive.querySelectorAll('[data-only]')];
   const status = archive.querySelector('[data-status]');
   const work = archive.querySelector('.work-toolbar') || archive.querySelector('#work');
   const motion = matchMedia('(prefers-reduced-motion: reduce)');
@@ -25,6 +25,8 @@
     animations.forEach((a) => a.cancel());
     animations.clear();
     archive.dataset.active = category;
+    const label = filters.find(link => link.dataset.filter === category)?.textContent.trim();
+    if (label) document.title = `${label} — Chen-Hsi Wu`;
     if (hero) hero.hidden = category !== 'all';
     let count = 0;
     cards.forEach((card) => {
@@ -38,9 +40,10 @@
       }
       count++;
     });
-    if (extra) extra.hidden = category !== 'others';
+    categorySections.forEach(section => section.hidden = section.dataset.only !== category);
     filters.forEach((a) => a.dataset.filter === category ? a.setAttribute('aria-current','true') : a.removeAttribute('aria-current'));
-    status.textContent = `Showing ${count} projects.`;
+    const studies = categorySections.filter(section => !section.hidden).reduce((total, section) => total + section.querySelectorAll('[data-study]').length, 0);
+    status.textContent = `Showing ${count} project${count === 1 ? '' : 's'}${studies ? ` and ${studies} visual studies` : ''}.`;
   }
   filters.forEach((a) => a.addEventListener('click', (event) => {
     if (event.button !== 0 || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
