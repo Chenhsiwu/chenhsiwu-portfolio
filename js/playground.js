@@ -13,6 +13,7 @@
     ['1984-book-covers', '1984 — Conceptual Book Covers', '1984 book'],
     ['swapstyle', 'SwapStyle', 'Sunglasses flower'],
     ['flowfinder', 'Flowfinder', 'Focus timer'],
+    ['save-food', 'Save Food', 'Food lifebuoy'],
     ['5aboa', '5aboa', 'Breakfast burger logo'],
     ['ournest', 'OurNest', 'Little Sprout'],
     ['mindful-adventure', 'Mindful Adventure', 'Bud flower'],

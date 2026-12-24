@@ -1,0 +1,31 @@
+.save-food-case{--chapter-ink:#526b61;--chapter-line:#bfc6a4;--chapter-number:#88966e}
+.original-layout .case.save-food-case .hero-frame img{display:block;width:100%;height:auto;max-height:none;object-fit:contain}
+.original-layout .case.save-food-case>.body.container{width:min(840px,calc(100% - 2 * var(--case-margin) - 32px));max-width:none;padding-inline:0}
+.save-food-case .chapter-head,.save-food-case .chapter-body>p,.save-food-case .save-food-decisions{max-width:600px;margin-inline:auto}
+.original-layout .save-food-case .save-food-figure{margin:32px 0 0;min-width:0}
+.original-layout .save-food-case .save-food-figure img{display:block;width:100%;height:auto;object-fit:contain;background:#fff;border-radius:0}
+.save-food-case .save-food-figure figcaption{margin-top:12px;font:400 .8125rem/1.6 var(--font-sans);color:var(--ink-2)}
+.save-food-series{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;width:min(100%,600px);margin:28px auto 0;align-items:start}
+.save-food-case .save-food-series .save-food-figure{margin:0}
+.save-food-series img{aspect-ratio:648/1013;object-fit:contain}
+.save-food-case .save-food-process{width:min(100%,600px);margin-inline:auto}
+.save-food-decisions{padding-left:20px}
+.save-food-decisions li+li{margin-top:14px}
+.save-food-decisions strong{color:var(--chapter-ink)}
+@media(max-width:760px){.original-layout .case.save-food-case>.body.container{width:calc(100% - 40px)}.save-food-series{gap:10px}.save-food-case .save-food-series .save-food-figure{width:100%;margin:0}}
+
+.save-food-case .save-food-series figcaption{font-size:clamp(.625rem,1.2vw,.75rem);line-height:1.5;margin-top:10px}
+.original-layout .case.save-food-case .body .save-food-gallery-hint{max-width:600px;margin:12px auto 0;text-align:right;font-size:.8125rem;line-height:1.5;color:var(--ink-2)}
+
+/* Each poster has its own compact, complete process sequence. */
+.save-food-revisions{width:min(100%,600px);margin:32px auto 0}
+.save-food-revision+.save-food-revision{margin-top:44px;padding-top:28px;border-top:1px solid var(--rule)}
+.original-layout .save-food-case .body .save-food-revision h3{margin:0 0 12px;font-size:1.25rem;line-height:1.4}
+.original-layout .save-food-case .body .save-food-revision-note{margin:0 0 18px;font-size:.9375rem;line-height:1.7;color:var(--ink-2)}
+.save-food-revision-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;align-items:start}
+.save-food-case .save-food-revision-grid .save-food-figure{margin:0}
+.save-food-revision-grid img{aspect-ratio:648/1013;object-fit:contain}
+.save-food-case .save-food-revision-grid figcaption{margin-top:10px;font-size:clamp(.625rem,1.2vw,.75rem);line-height:1.5}
+/* A very narrow display trim removes PDF image-boundary lines only. */
+:is(.save-food-case,.image-viewer) img[src$="-flat.webp"]{clip-path:inset(.15% .3%)}
+@media(max-width:760px){.save-food-revision-grid{gap:10px}}
