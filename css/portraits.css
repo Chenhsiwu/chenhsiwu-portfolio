@@ -1,0 +1,17 @@
+/* Complete photographic compositions, with the same quiet margins as other work. */
+.original-layout .case.portraits-case>.hero .hero-frame img{height:min(72svh,760px);max-height:none;object-fit:contain}
+.portraits-case>.hero .hero-frame>a{display:block}
+.portraits-case .portraits-cover-caption{margin-top:12px;font-size:.8125rem;line-height:1.6;color:var(--ink-2)}
+.original-layout .portraits-case .portrait-collection{margin:64px auto 0}
+.portrait-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:48px 36px}
+.portrait-grid figure{margin:0;min-width:0}
+.portrait-grid a{display:block}
+.portrait-grid img{display:block;width:100%;height:auto;aspect-ratio:2/3;object-fit:contain;border-radius:0}
+.portrait-grid .portrait-landscape{grid-column:1/-1}
+.portrait-grid .portrait-landscape img{aspect-ratio:auto}
+.portrait-grid>figure:last-child:nth-child(even):not(.portrait-landscape),.portrait-grid>figure:nth-last-child(2):nth-child(odd):not(.portrait-landscape){grid-column:1/-1;width:calc((100% - 36px)/2);justify-self:center}
+.portrait-grid figcaption{margin-top:12px;font-size:.8125rem;line-height:1.6;color:var(--ink-2)}
+.portraits-hint{margin:0 0 24px;font-size:.8125rem;color:var(--ink-2)}
+.portraits-source{margin:40px 0 0;text-align:center;font-size:.875rem}
+.portraits-source a{color:var(--ink-2);text-underline-offset:4px}
+@media(max-width:640px){.portrait-grid{grid-template-columns:1fr;gap:36px}.portrait-grid>figure:last-child:nth-child(even):not(.portrait-landscape),.portrait-grid>figure:nth-last-child(2):nth-child(odd):not(.portrait-landscape){width:100%}.original-layout .case.portraits-case>.hero .hero-frame img{height:auto;max-height:65svh}.original-layout .portraits-case .portrait-collection{margin-top:40px}}

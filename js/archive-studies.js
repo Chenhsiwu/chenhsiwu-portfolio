@@ -5,11 +5,16 @@
   const image = dialog.querySelector('img');
   const title = dialog.querySelector('h2');
   const status = dialog.querySelector('[role="status"]');
+  const description = dialog.querySelector('.study-viewer-description');
   let opener, overflow;
   document.querySelectorAll('[data-study-image]').forEach(button => button.addEventListener('click', () => {
     opener = button;
     const figure = button.closest('figure');
     title.textContent = figure.querySelector('.study-title').firstChild.textContent;
+    description.textContent = figure.querySelector('.study-description')?.textContent || '';
+    description.hidden = !description.textContent;
+    if (description.hidden) dialog.removeAttribute('aria-describedby');
+    else dialog.setAttribute('aria-describedby', description.id);
     image.alt = button.querySelector('img').alt;
     status.textContent = 'Loading image…';
     status.hidden = false;

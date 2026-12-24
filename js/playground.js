@@ -21,6 +21,7 @@
     ['green-and-sun', 'Green & Sun', 'Glass bottle'],
     ['handled-fan', 'Handled Fan', 'Pumpkin fan'],
     ['printmaking', 'Printmaking', 'Sun and stars print'],
+    ['portraits', 'Couple Portraits', 'Portrait camera'],
     ['the-blue', 'The Blue', 'Blue pixel camera'],
   ].map(([slug, name, motif]) => ({ slug, name, motif,
     href: (document.getElementById(`work-${slug}`)?.querySelector('.project-link') || field.querySelector(`[data-project="${slug}"]`)).href,
